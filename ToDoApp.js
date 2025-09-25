@@ -20,6 +20,7 @@ class TodoManager {
         }
     }
 
+    
     // Method to print tasks to the console
     displayTasks() {
         console.log("--- TODO LIST ---");
